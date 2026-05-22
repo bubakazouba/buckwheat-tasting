@@ -1,0 +1,1382 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Buckwheat Spectator — The Definitive Guide to Fagopyrum Connoisseurship</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Cormorant+SC:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>/* page-local overrides */
+  :root {
+    --cream: #f8f4ec;
+    --parchment: #ede8db;
+    --burgundy: #4a1529;
+    --burgundy-light: #6b2040;
+    --gold: #b8860b;
+    --gold-light: #d4a017;
+    --gold-pale: #e8d5a3;
+    --ink: #1c1208;
+    --ink-mid: #3a2e1f;
+    --ink-light: #6b5e4a;
+    --rule: #c9b98a;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: 'EB Garamond', 'Garamond', Georgia, serif;
+    font-size: 18px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+    background: var(--cream);
+  }
+
+  /* ── MASTHEAD ── */
+  .masthead {
+    background: var(--burgundy);
+    color: var(--gold-pale);
+    text-align: center;
+    padding: 0.4rem 1rem;
+    font-family: 'Cormorant SC', serif;
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+    font-weight: 400;
+  }
+  .masthead a { color: var(--gold-pale); text-decoration: none; }
+
+  /* ── NAV ── */
+  nav {
+    background: var(--cream);
+    border-bottom: 2px solid var(--gold);
+    border-top: 1px solid var(--rule);
+    text-align: center;
+    padding: 0.55rem 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  nav a {
+    font-family: 'Cormorant SC', serif;
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    color: var(--burgundy);
+    text-decoration: none;
+    margin: 0 1.1rem;
+    font-weight: 600;
+  }
+  nav a:hover { color: var(--gold); }
+
+  /* ── HERO ── */
+  .hero {
+    background: var(--burgundy);
+    color: var(--cream);
+    text-align: center;
+    padding: 5rem 2rem 4.5rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-botanical {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    opacity: 0.08;
+    pointer-events: none;
+  }
+  .hero-kicker {
+    font-family: 'Cormorant SC', serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.3em;
+    color: var(--gold-pale);
+    margin-bottom: 1.2rem;
+  }
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.4rem, 5vw, 4rem);
+    font-weight: 300;
+    letter-spacing: 0.03em;
+    color: var(--cream);
+    margin: 0 0 0.6rem;
+    line-height: 1.15;
+  }
+  .hero h1 em {
+    font-style: italic;
+    color: var(--gold-pale);
+  }
+  .hero-subtitle {
+    font-family: 'EB Garamond', serif;
+    font-style: italic;
+    font-size: 1.15rem;
+    color: var(--gold-pale);
+    max-width: 640px;
+    margin: 0 auto 2.5rem;
+    line-height: 1.6;
+  }
+  .hero-rule {
+    width: 80px;
+    border: none;
+    border-top: 1px solid var(--gold);
+    margin: 0 auto 2rem;
+  }
+  .hero-quote {
+    max-width: 600px;
+    margin: 0 auto;
+    border-left: 3px solid var(--gold);
+    padding-left: 1.4rem;
+    text-align: left;
+  }
+  .hero-quote blockquote {
+    font-family: 'EB Garamond', serif;
+    font-style: italic;
+    font-size: 1.1rem;
+    color: var(--cream);
+    margin: 0 0 0.5rem;
+    line-height: 1.6;
+  }
+  .hero-quote cite {
+    font-family: 'Cormorant SC', serif;
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+    color: var(--gold-pale);
+    font-style: normal;
+  }
+
+  /* ── SECTION SHELL ── */
+  section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+  }
+  section.full-bleed {
+    max-width: none;
+    padding: 0;
+  }
+  .section-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+  }
+  .alt-bg {
+    background: var(--parchment);
+  }
+
+  h2.section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    font-size: 2.2rem;
+    letter-spacing: 0.04em;
+    color: var(--burgundy);
+    margin: 0 0 0.3rem;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 0.6rem;
+  }
+  .section-label {
+    font-family: 'Cormorant SC', serif;
+    font-size: 0.68rem;
+    letter-spacing: 0.25em;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 0.3rem;
+  }
+  .section-intro {
+    font-family: 'EB Garamond', serif;
+    font-style: italic;
+    color: var(--ink-light);
+    font-size: 1rem;
+    margin: 0.8rem 0 2.5rem;
+    max-width: 680px;
+  }
+
+  /* ── CULTIVAR GRID ── */
+  .cultivar-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    gap: 2px;
+    background: var(--rule);
+    border: 2px solid var(--rule);
+  }
+  .cultivar-card {
+    background: var(--cream);
+    padding: 1.6rem 1.5rem 1.4rem;
+    position: relative;
+  }
+  .cultivar-card.prestige {
+    background: #fdf8f0;
+    border-top: 3px solid var(--gold);
+  }
+  .card-score {
+    position: absolute;
+    top: 1.4rem;
+    right: 1.4rem;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.9rem;
+    font-weight: 700;
+    color: var(--burgundy);
+    line-height: 1;
+  }
+  .card-score.legendary {
+    color: var(--gold);
+  }
+  .card-score small {
+    font-size: 0.6em;
+    font-weight: 400;
+    color: var(--ink-light);
+    display: block;
+    text-align: center;
+  }
+  .card-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--burgundy);
+    margin: 0 0 0.1rem;
+    padding-right: 3rem;
+    line-height: 1.2;
+  }
+  .card-vintage-region {
+    font-family: 'Cormorant SC', serif;
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+    color: var(--ink-light);
+    margin-bottom: 0.8rem;
+  }
+  .card-tasting {
+    font-family: 'EB Garamond', serif;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: var(--ink-mid);
+    margin-bottom: 0.9rem;
+    font-style: italic;
+  }
+  .card-tasting strong {
+    font-style: normal;
+    font-size: 0.72rem;
+    font-family: 'Cormorant SC', serif;
+    letter-spacing: 0.1em;
+    color: var(--burgundy);
+  }
+  .card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-top: 1px solid var(--rule);
+    padding-top: 0.7rem;
+    margin-top: 0.5rem;
+  }
+  .card-price {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .card-price small {
+    font-weight: 400;
+    font-size: 0.75rem;
+    color: var(--ink-light);
+  }
+  .card-badge {
+    font-family: 'Cormorant SC', serif;
+    font-size: 0.62rem;
+    letter-spacing: 0.14em;
+    padding: 0.15rem 0.55rem;
+    background: var(--parchment);
+    border: 1px solid var(--rule);
+    color: var(--ink-light);
+  }
+  .card-badge.prestige-badge {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: #fff;
+  }
+  .card-badge.legendary-badge {
+    background: var(--burgundy);
+    border-color: var(--burgundy);
+    color: var(--gold-pale);
+  }
+
+  /* ── FLAVOR WHEEL ── */
+  .wheel-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+  .wheel-svg-wrap {
+    width: 100%;
+    max-width: 560px;
+  }
+  .wheel-legend {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 0.6rem 1.5rem;
+    width: 100%;
+    max-width: 780px;
+    margin-top: 0.5rem;
+  }
+  .wheel-legend-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: 'Cormorant SC', serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    color: var(--ink-mid);
+  }
+  .wheel-swatch {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  /* ── VINTAGE CHART ── */
+  .vintage-table-wrap {
+    overflow-x: auto;
+  }
+  table.vintage-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  .vintage-table th {
+    font-family: 'Cormorant SC', serif;
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+    color: var(--cream);
+    background: var(--burgundy);
+    padding: 0.6rem 0.8rem;
+    text-align: left;
+    font-weight: 600;
+  }
+  .vintage-table td {
+    padding: 0.55rem 0.8rem;
+    border-bottom: 1px solid var(--rule);
+    color: var(--ink-mid);
+    font-family: 'EB Garamond', serif;
+    vertical-align: top;
+    line-height: 1.45;
+  }
+  .vintage-table tr:nth-child(even) td {
+    background: var(--parchment);
+  }
+  .vintage-table td.year {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 700;
+    color: var(--burgundy);
+    font-size: 1.05rem;
+    white-space: nowrap;
+  }
+  .score-cell {
+    text-align: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 700;
+    font-size: 1.05rem;
+    white-space: nowrap;
+  }
+  .score-excellent { color: var(--burgundy); }
+  .score-outstanding { color: var(--gold); }
+  .score-legendary { color: #8b0000; }
+  .vintage-note {
+    font-style: italic;
+    color: var(--ink-light);
+    font-size: 0.83rem;
+  }
+
+  /* ── PAIRINGS ── */
+  .pairings-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 1.8rem;
+    margin-top: 0.5rem;
+  }
+  .pairing-card {
+    border: 1px solid var(--rule);
+    padding: 1.5rem 1.5rem 1.3rem;
+    background: var(--cream);
+    position: relative;
+  }
+  .pairing-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 4px;
+    height: 100%;
+    background: var(--gold);
+  }
+  .pairing-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--burgundy);
+    margin: 0 0 0.6rem;
+    line-height: 1.3;
+  }
+  .pairing-body {
+    font-family: 'EB Garamond', serif;
+    font-size: 0.92rem;
+    font-style: italic;
+    color: var(--ink-mid);
+    line-height: 1.6;
+    margin: 0;
+  }
+
+  /* ── CERTIFICATION ── */
+  .cert-ladder {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0;
+    border: 2px solid var(--rule);
+  }
+  .cert-tier {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .cert-tier:last-child { border-bottom: none; }
+  .cert-tier.header {
+    background: var(--burgundy);
+  }
+  .cert-tier.header .cert-cell {
+    font-family: 'Cormorant SC', serif;
+    font-size: 0.68rem;
+    letter-spacing: 0.14em;
+    color: var(--cream);
+    font-weight: 600;
+    border-color: rgba(255,255,255,0.15);
+  }
+  .cert-cell {
+    padding: 1.1rem 1.2rem;
+    border-right: 1px solid var(--rule);
+    font-family: 'EB Garamond', serif;
+    font-size: 0.9rem;
+    color: var(--ink-mid);
+  }
+  .cert-cell:last-child { border-right: none; }
+  .cert-tier:nth-child(even) .cert-cell { background: var(--parchment); }
+  .cert-tier.elite .cert-cell { background: #fdf5e8; }
+  .cert-tier.elite .cert-cell:first-child .cert-name { color: var(--gold); }
+  .cert-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: var(--burgundy);
+    display: block;
+    margin-bottom: 0.25rem;
+  }
+  .cert-abbrev {
+    font-family: 'Cormorant SC', serif;
+    font-size: 0.68rem;
+    letter-spacing: 0.14em;
+    color: var(--ink-light);
+  }
+  .cert-locations {
+    font-style: italic;
+    font-size: 0.8rem;
+    color: var(--ink-light);
+    margin-top: 0.4rem;
+    display: block;
+  }
+  .cert-stat {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--burgundy);
+    display: block;
+  }
+  .cert-stat.danger { color: #8b0000; }
+  .cert-stat.gold-stat { color: var(--gold); }
+
+  /* ── EVENTS ── */
+  .events-list {
+    display: grid;
+    gap: 1.5rem;
+  }
+  .event-card {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 1.5rem;
+    border: 1px solid var(--rule);
+    padding: 1.4rem 1.5rem;
+    background: var(--cream);
+    align-items: start;
+  }
+  .event-date-block {
+    text-align: center;
+    border-right: 1px solid var(--rule);
+    padding-right: 1.5rem;
+  }
+  .event-month {
+    font-family: 'Cormorant SC', serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    color: var(--gold);
+    display: block;
+  }
+  .event-day {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--burgundy);
+    line-height: 1;
+    display: block;
+  }
+  .event-year {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.8rem;
+    color: var(--ink-light);
+  }
+  .event-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 1.15rem;
+    color: var(--burgundy);
+    margin: 0 0 0.3rem;
+  }
+  .event-meta {
+    font-family: 'Cormorant SC', serif;
+    font-size: 0.68rem;
+    letter-spacing: 0.1em;
+    color: var(--ink-light);
+    margin-bottom: 0.5rem;
+  }
+  .event-desc {
+    font-family: 'EB Garamond', serif;
+    font-style: italic;
+    font-size: 0.9rem;
+    color: var(--ink-mid);
+    margin: 0 0 0.8rem;
+    line-height: 1.55;
+  }
+  .event-price {
+    display: inline-block;
+    background: var(--burgundy);
+    color: var(--gold-pale);
+    font-family: 'Cormorant SC', serif;
+    font-size: 0.68rem;
+    letter-spacing: 0.14em;
+    padding: 0.2rem 0.7rem;
+  }
+  .event-enquire {
+    display: inline-block;
+    border: 1px solid var(--rule);
+    color: var(--ink-mid);
+    font-family: 'Cormorant SC', serif;
+    font-size: 0.68rem;
+    letter-spacing: 0.14em;
+    padding: 0.2rem 0.7rem;
+    margin-left: 0.5rem;
+    cursor: pointer;
+    background: none;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--burgundy);
+    color: var(--gold-pale);
+    padding: 3.5rem 2rem;
+    text-align: center;
+  }
+  .footer-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem;
+    font-weight: 300;
+    letter-spacing: 0.08em;
+    color: var(--cream);
+    margin: 0 0 0.3rem;
+  }
+  .footer-strap {
+    font-family: 'Cormorant SC', serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.22em;
+    color: var(--gold-pale);
+    margin-bottom: 2rem;
+  }
+  .footer-rule {
+    border: none;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    margin: 2rem auto;
+    max-width: 400px;
+  }
+  .footer-links {
+    margin-bottom: 1.5rem;
+  }
+  .footer-links a {
+    font-family: 'Cormorant SC', serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.14em;
+    color: var(--gold-pale);
+    text-decoration: none;
+    margin: 0 1rem;
+    opacity: 0.85;
+  }
+  .footer-links a:hover { opacity: 1; }
+  .footer-masthead {
+    font-family: 'Cormorant SC', serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.12em;
+    color: rgba(232,213,163,0.55);
+    line-height: 2;
+  }
+  .footer-copyright {
+    margin-top: 2rem;
+    font-size: 0.75rem;
+    color: rgba(232,213,163,0.4);
+    font-family: 'Cormorant SC', serif;
+    letter-spacing: 0.08em;
+  }
+
+  @media (max-width: 640px) {
+    .cert-tier { grid-template-columns: 1fr 1fr; }
+    .cert-tier.header .cert-cell:nth-child(3),
+    .cert-tier.header .cert-cell:nth-child(4) { display: none; }
+    .cert-cell:nth-child(3), .cert-cell:nth-child(4) { display: none; }
+    .event-card { grid-template-columns: 1fr; }
+    .event-date-block { border-right: none; border-bottom: 1px solid var(--rule); padding-right: 0; padding-bottom: 0.8rem; text-align: left; display: flex; gap: 0.5rem; align-items: baseline; }
+    nav a { margin: 0 0.5rem; font-size: 0.7rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- MASTHEAD -->
+<div class="masthead">
+  Buckwheat Spectator &nbsp;&middot;&nbsp; Est. 1987 &nbsp;&middot;&nbsp;
+  <a href="#">Vol. XXXVIII, No. 4</a> &nbsp;&middot;&nbsp; The International Journal of Fagopyrum Scholarship
+</div>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="active">Home</a>
+  <a href="cultivars.html">Cultivars</a>
+  <a href="regions.html">Regions</a>
+  <a href="aromas.html">Aromas</a>
+  <a href="vintages.html">Vintages</a>
+  <a href="pairings.html">Pairings</a>
+  <a href="certification.html">Certification</a>
+  <a href="critics.html">Critics</a>
+  <a href="events.html">Events</a>
+  <a href="visit.html">Visit</a>
+  <a href="reserve.html">Reserve</a>
+  <a href="concours.html">Concours</a>
+  <a href="about.html">About</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <!-- Botanical SVG watermark -->
+  <svg class="hero-botanical" viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <!-- Buckwheat plant silhouette — stylized botanical illustration -->
+    <g fill="none" stroke="#f8f4ec" stroke-width="1.2">
+      <!-- Main stem -->
+      <path d="M400,480 C398,420 402,380 395,300 C390,230 410,160 405,80"/>
+      <!-- Branch 1 -->
+      <path d="M400,320 C370,300 340,280 310,250 C285,225 260,195 240,160"/>
+      <!-- Branch 1 leaves -->
+      <ellipse cx="280" cy="270" rx="28" ry="12" transform="rotate(-35,280,270)" stroke-width="0.9"/>
+      <ellipse cx="245" cy="235" rx="22" ry="9" transform="rotate(-40,245,235)" stroke-width="0.9"/>
+      <!-- Branch 2 right -->
+      <path d="M398,260 C430,238 462,220 490,195 C515,175 540,148 565,120"/>
+      <ellipse cx="450" cy="228" rx="26" ry="11" transform="rotate(30,450,228)" stroke-width="0.9"/>
+      <ellipse cx="510" cy="182" rx="20" ry="8" transform="rotate(28,510,182)" stroke-width="0.9"/>
+      <!-- Flower clusters at tips -->
+      <circle cx="405" cy="80" r="4"/>
+      <circle cx="395" cy="72" r="3"/>
+      <circle cx="413" cy="74" r="3"/>
+      <circle cx="400" cy="65" r="2.5"/>
+      <circle cx="240" cy="160" r="3.5"/>
+      <circle cx="230" cy="152" r="2.5"/>
+      <circle cx="248" cy="153" r="2.5"/>
+      <circle cx="565" cy="120" r="3.5"/>
+      <circle cx="555" cy="112" r="2.5"/>
+      <circle cx="572" cy="112" r="2.5"/>
+      <!-- Root system -->
+      <path d="M400,480 C385,490 370,495 355,492"/>
+      <path d="M400,480 C415,490 428,496 442,494"/>
+      <path d="M398,478 C390,488 382,498 375,502"/>
+    </g>
+    <!-- Second plant, offset -->
+    <g fill="none" stroke="#f8f4ec" stroke-width="0.9" opacity="0.6" transform="translate(-180, 60) scale(0.75)">
+      <path d="M400,480 C398,420 402,380 395,300 C390,230 410,160 405,80"/>
+      <path d="M400,320 C370,300 340,280 310,250 C285,225 260,195 240,160"/>
+      <path d="M398,260 C430,238 462,220 490,195 C515,175 540,148 565,120"/>
+      <circle cx="405" cy="80" r="4"/><circle cx="240" cy="160" r="3.5"/><circle cx="565" cy="120" r="3.5"/>
+    </g>
+    <!-- Third plant, right -->
+    <g fill="none" stroke="#f8f4ec" stroke-width="0.9" opacity="0.45" transform="translate(280, 100) scale(0.65)">
+      <path d="M400,480 C398,420 402,380 395,300 C390,230 410,160 405,80"/>
+      <path d="M400,320 C370,300 340,280 310,250"/>
+      <path d="M398,260 C430,238 462,220 490,195 C515,175 540,148 565,120"/>
+      <circle cx="405" cy="80" r="4"/><circle cx="565" cy="120" r="3.5"/>
+    </g>
+  </svg>
+
+  <div style="position:relative;z-index:1;">
+    <p class="hero-kicker">Est. 1987 &nbsp;&middot;&nbsp; Authoritative Since the First Harvest</p>
+    <h1>The Definitive Guide to<br><em>Fagopyrum</em> Connoisseurship</h1>
+    <p class="hero-subtitle">Provenance, terroir, and the unhurried pursuit of exceptional buckwheat — from the volcanic loam of the Tartary highlands to the mineral-laced alluvial plains of the Volga basin.</p>
+    <hr class="hero-rule">
+    <div class="hero-quote">
+      <blockquote>"Unambiguously transcendent. The 2019 Mancan Reserve from the Allegheny Plateau delivers a palate of uncommon depth and intellectual rigour that this critic has not encountered in three decades of serious groat study. Compelling, even humbling. One pours slowly, and says nothing."</blockquote>
+      <cite>Margaux Estienne-Beauvoir &nbsp;&mdash;&nbsp; Buckwheat Spectator, 98 pts &nbsp;&middot;&nbsp; December 2019</cite>
+    </div>
+  </div>
+</div>
+
+<!-- CULTIVAR REGISTRY -->
+<section id="cultivars" class="full-bleed">
+  <div class="section-inner">
+    <span class="section-label">Cultivar Registry</span>
+    <h2 class="section-title">Distinguished Groats of the World</h2>
+    <p class="section-intro">Each entry below has been evaluated by the Buckwheat Spectator tasting panel under controlled milling conditions at 12&#176;C ambient. Scores are issued on the 100-point Estienne-Beauvoir scale.</p>
+  </div>
+  <div class="cultivar-grid">
+
+    <!-- 1. Mancan Reserve 2019 — Legendary -->
+    <div class="cultivar-card prestige">
+      <div class="card-score legendary">98<small>pts</small></div>
+      <div class="card-name">Domaine Mancan Reserve</div>
+      <div class="card-vintage-region">2019 &nbsp;&middot;&nbsp; Allegheny Plateau, Pennsylvania</div>
+      <div class="card-tasting">
+        <strong>Nose:</strong> Roasted hazelnut, warm beeswax, and a precise sliver of dried apricot — elusive and persistent.<br>
+        <strong>Palate:</strong> Assertive nuttiness yields to malted earth and iron-rich mineral depth; finish lingers for over forty seconds with notes of toasted barley and grey slate.<br>
+        <strong>Pairing:</strong> Cured roe, aged Comté, and considered silence.
+      </div>
+      <div class="card-footer">
+        <div class="card-price">$480 <small>per kg</small></div>
+        <div class="card-badge legendary-badge">Legendary</div>
+      </div>
+    </div>
+
+    <!-- 2. Domaine de Petrovsky Reserve 2018 -->
+    <div class="cultivar-card prestige">
+      <div class="card-score">96<small>pts</small></div>
+      <div class="card-name">Domaine de Petrovsky R&eacute;serve</div>
+      <div class="card-vintage-region">2018 &nbsp;&middot;&nbsp; Volga Basin, Smolensk Oblast</div>
+      <div class="card-tasting">
+        <strong>Nose:</strong> Wet stone, raw linen, and a reticent whisper of wild thyme gathered before first light.<br>
+        <strong>Palate:</strong> Compact and mineral-driven, with barnyard undertones that unfurl gradually into dark bread and white pepper; finish is remarkably austere.<br>
+        <strong>Pairing:</strong> Cold smoked sturgeon, buckwheat blini, and a glass of Krug Blanc de Blancs.
+      </div>
+      <div class="card-footer">
+        <div class="card-price">$340 <small>per kg</small></div>
+        <div class="card-badge prestige-badge">Reserve</div>
+      </div>
+    </div>
+
+    <!-- 3. Manor 2021 -->
+    <div class="cultivar-card prestige">
+      <div class="card-score">94<small>pts</small></div>
+      <div class="card-name">Manor Grand Cru</div>
+      <div class="card-vintage-region">2021 &nbsp;&middot;&nbsp; Pennsylvania Dutch Country</div>
+      <div class="card-tasting">
+        <strong>Nose:</strong> Freshly turned earth, almond skin, and a confident note of toasted oat that anchors the aromatic profile admirably.<br>
+        <strong>Palate:</strong> Round and harmonious; medium-bodied with a pleasingly saline mid-palate and a conclusion of warm malt and dry clay.<br>
+        <strong>Pairing:</strong> Iberico ham shaved thin, a wedge of Manchego, and silence of the Sunday-morning variety.
+      </div>
+      <div class="card-footer">
+        <div class="card-price">$185 <small>per kg</small></div>
+        <div class="card-badge prestige-badge">Grand Cru</div>
+      </div>
+    </div>
+
+    <!-- 4. Koto 2022 -->
+    <div class="cultivar-card">
+      <div class="card-score">93<small>pts</small></div>
+      <div class="card-name">Koto Single-Origin</div>
+      <div class="card-vintage-region">2022 &nbsp;&middot;&nbsp; Hokkaido Lowlands, Japan</div>
+      <div class="card-tasting">
+        <strong>Nose:</strong> Green stem, clean river-stone, and a faint suggestion of white chrysanthemum at its most fleeting.<br>
+        <strong>Palate:</strong> Delicate yet focused, with a mid-palate of cut grass and raw walnut resolving into a clean, almost imperceptibly floral finish of unusual length.<br>
+        <strong>Pairing:</strong> Cold soba served over ice, dashi broth, and a single sprig of shiso.
+      </div>
+      <div class="card-footer">
+        <div class="card-price">$96 <small>per kg</small></div>
+        <div class="card-badge">Premier Cru</div>
+      </div>
+    </div>
+
+    <!-- 5. Horizon 2020 -->
+    <div class="cultivar-card">
+      <div class="card-score">91<small>pts</small></div>
+      <div class="card-name">Horizon</div>
+      <div class="card-vintage-region">2020 &nbsp;&middot;&nbsp; Manchurian Heartland, Inner Mongolia</div>
+      <div class="card-tasting">
+        <strong>Nose:</strong> Dried hay and a bold barnyard register that, upon aeration, reveals surprising grace notes of caramelised malt and light tobacco.<br>
+        <strong>Palate:</strong> Full-bodied and rustic in the finest sense; the structural tannin-equivalents of the hull deliver a drying, savory conclusion of considerable authority.<br>
+        <strong>Pairing:</strong> Aged gouda, dark rye bread, and a dram of peated whisky alongside.
+      </div>
+      <div class="card-footer">
+        <div class="card-price">$52 <small>per kg</small></div>
+        <div class="card-badge">Village-Level</div>
+      </div>
+    </div>
+
+    <!-- 6. Pennquad 2023 -->
+    <div class="cultivar-card">
+      <div class="card-score">90<small>pts</small></div>
+      <div class="card-name">Pennquad</div>
+      <div class="card-vintage-region">2023 &nbsp;&middot;&nbsp; Central Pennsylvania</div>
+      <div class="card-tasting">
+        <strong>Nose:</strong> Toasted almond, warm clay, and a sturdy backbone of fresh-cut alfalfa that grounds the nose with admirable confidence.<br>
+        <strong>Palate:</strong> Accessible and generous; the mid-palate offers a textbook demonstration of the nutty-mineral interplay that defines the Pennsylvania-Dutch corridor at its most expressive.<br>
+        <strong>Pairing:</strong> Pan-seared foie gras, brioche, and a late-harvest Gewurztraminer from Alsace.
+      </div>
+      <div class="card-footer">
+        <div class="card-price">$38 <small>per kg</small></div>
+        <div class="card-badge">Regional</div>
+      </div>
+    </div>
+
+    <!-- 7. Manisoba 2021 Tartary -->
+    <div class="cultivar-card">
+      <div class="card-score">92<small>pts</small></div>
+      <div class="card-name">Manisoba Tartary Reserve</div>
+      <div class="card-vintage-region">2021 &nbsp;&middot;&nbsp; Tartary Highlands, Yunnan Province</div>
+      <div class="card-tasting">
+        <strong>Nose:</strong> The most complex expression of the Tartary sub-species currently available: iron mineral, dense forest floor, and a thread of wild honey traversing the entire aromatic arc.<br>
+        <strong>Palate:</strong> Explosive and structured; rutin-rich bitterness provides the backbone while wild-ferment complexity and dark earth deliver the drama. A groat of genuine consequence.<br>
+        <strong>Pairing:</strong> Miso-cured black cod, black garlic, and a 2016 Barolo from Serralunga.
+      </div>
+      <div class="card-footer">
+        <div class="card-price">$142 <small>per kg</small></div>
+        <div class="card-badge prestige-badge">Tartary</div>
+      </div>
+    </div>
+
+    <!-- 8. Springfield 2022 -->
+    <div class="cultivar-card">
+      <div class="card-score">88<small>pts</small></div>
+      <div class="card-name">Springfield</div>
+      <div class="card-vintage-region">2022 &nbsp;&middot;&nbsp; Eastern Ontario Plateau</div>
+      <div class="card-tasting">
+        <strong>Nose:</strong> Straightforward and forthright — toasted bread, caramel, and a brief encounter with wet slate before closing on fresh straw.<br>
+        <strong>Palate:</strong> Approachable and correct; lacks the mineral tension of the great Pennsylvanian examples but compensates with warmth and structural honesty. An estimable everyday groat.<br>
+        <strong>Pairing:</strong> Soba noodles with dipping sauce, or a simply prepared kasha porridge with cultured butter.
+      </div>
+      <div class="card-footer">
+        <div class="card-price">$18 <small>per kg</small></div>
+        <div class="card-badge">Table-Level</div>
+      </div>
+    </div>
+
+    <!-- 9. Common Gray 2020 -->
+    <div class="cultivar-card">
+      <div class="card-score">89<small>pts</small></div>
+      <div class="card-name">Common Gray, Heritage Selection</div>
+      <div class="card-vintage-region">2020 &nbsp;&middot;&nbsp; Volga Basin, Tula Region</div>
+      <div class="card-tasting">
+        <strong>Nose:</strong> The ur-expression of common buckwheat at its most meditative: old wood, smoked grain, and the particular quality of morning air over a late-September field.<br>
+        <strong>Palate:</strong> Precise, if modest in ambition; delivers reliable nutty-mineral character with a gentle malt finish. A groat the critic returns to annually for its unpretentious fidelity.<br>
+        <strong>Pairing:</strong> Blini with cr&egrave;me fra&icirc;che and Osetra caviar. Or, for the Monday palate, fried egg and rye toast.
+      </div>
+      <div class="card-footer">
+        <div class="card-price">$12 <small>per kg</small></div>
+        <div class="card-badge">Heritage</div>
+      </div>
+    </div>
+
+    <!-- 10. Koban 2023 -->
+    <div class="cultivar-card">
+      <div class="card-score">91<small>pts</small></div>
+      <div class="card-name">Koban Micro-Lot</div>
+      <div class="card-vintage-region">2023 &nbsp;&middot;&nbsp; Niigata Prefecture, Japan</div>
+      <div class="card-tasting">
+        <strong>Nose:</strong> Austere and mineral-forward, with a reserve characteristic of the Echigo snow-basin terroir; after several minutes, cold stone gives way to toasted sesame and mountain air.<br>
+        <strong>Palate:</strong> Tightly wound, precise, demanding; the patience it requires on the palate is repaid at length with an extraordinary finish of wet granite and floral nectar.<br>
+        <strong>Pairing:</strong> Soba served warm, hand-torn nori, and a small cup of gyokuro.
+      </div>
+      <div class="card-footer">
+        <div class="card-price">$74 <small>per kg</small></div>
+        <div class="card-badge">Micro-Lot</div>
+      </div>
+    </div>
+
+    <!-- 11. Ch. Bourgeois-Lefebvre 2017 -->
+    <div class="cultivar-card prestige">
+      <div class="card-score">95<small>pts</small></div>
+      <div class="card-name">Ch&acirc;teau Bourgeois-Lefebvre, Cuvée Sombre</div>
+      <div class="card-vintage-region">2017 &nbsp;&middot;&nbsp; Brittany Uplands, France</div>
+      <div class="card-tasting">
+        <strong>Nose:</strong> Brittle caramel and smoked walnut, underpinned by a deep current of forest loam and the memory of ancient stone walls damp with Atlantic fog.<br>
+        <strong>Palate:</strong> Everything one hopes from a great Breton groat: mineral authority, persistent nuttiness, and a long, grave finish that speaks plainly of origin. A major statement.<br>
+        <strong>Pairing:</strong> Galettes compl&egrave;tes with Gruy&egrave;re and lardons. Or, more ambitiously, roasted pigeon and truffled lentil.
+      </div>
+      <div class="card-footer">
+        <div class="card-price">$290 <small>per kg</small></div>
+        <div class="card-badge prestige-badge">Prestige</div>
+      </div>
+    </div>
+
+    <!-- 12. Entry-Level: Koban Field 2024 -->
+    <div class="cultivar-card">
+      <div class="card-score">87<small>pts</small></div>
+      <div class="card-name">Springfield Field-Blend</div>
+      <div class="card-vintage-region">2024 &nbsp;&middot;&nbsp; Ontario, Canada</div>
+      <div class="card-tasting">
+        <strong>Nose:</strong> Honest and unaffected; toasted grain, a brief mineral flash, and nothing whatsoever to conceal.<br>
+        <strong>Palate:</strong> Clean, direct, and earnest in the tradition of good yeoman buckwheat. The entry-level expression that introduces new students to the discipline without intimidation.<br>
+        <strong>Pairing:</strong> Pancakes. Preferably made by someone you trust.
+      </div>
+      <div class="card-footer">
+        <div class="card-price">$4 <small>per kg</small></div>
+        <div class="card-badge">Entry</div>
+      </div>
+    </div>
+
+  </div><!-- .cultivar-grid -->
+</section>
+
+<!-- FLAVOR WHEEL -->
+<section id="wheel" class="full-bleed alt-bg">
+  <div class="section-inner">
+    <span class="section-label">Sensory Analysis</span>
+    <h2 class="section-title">The Estienne-Beauvoir Aroma Wheel</h2>
+    <p class="section-intro">Developed over nine years of blind panel evaluation at the Institut Fagopyrum, Dijon. Six primary aroma families; twenty-eight descriptors; one diagnostic framework.</p>
+
+    <div class="wheel-container">
+      <div class="wheel-svg-wrap">
+        <svg viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;">
+          <defs>
+            <style>
+              .wheel-label { font-family: 'Cormorant SC', 'Georgia', serif; font-size: 9.5px; letter-spacing: 0.06em; }
+              .wheel-label-inner { font-family: 'Cormorant Garamond', 'Georgia', serif; font-size: 10.5px; font-weight: 700; letter-spacing: 0.04em; }
+              .wheel-label-outer { font-family: 'EB Garamond', 'Georgia', serif; font-size: 8.5px; font-style: italic; }
+            </style>
+          </defs>
+          <!-- Center circle -->
+          <circle cx="280" cy="280" r="48" fill="#4a1529"/>
+          <text x="280" y="275" text-anchor="middle" fill="#f8f4ec" font-family="Cormorant Garamond, Georgia, serif" font-size="11" font-weight="600" letter-spacing="0.08em">BUCKWHEAT</text>
+          <text x="280" y="292" text-anchor="middle" fill="#e8d5a3" font-family="Cormorant SC, Georgia, serif" font-size="8" letter-spacing="0.12em">AROMA WHEEL</text>
+
+          <!-- SECTOR 1: NUTTY (top-right, 0-60deg) — warm brown #b8860b -->
+          <path d="M280,280 L280,55 A225,225 0 0,1 475.1,392.5 Z" fill="#c8960c" opacity="0.18"/>
+          <path d="M280,280 L280,90 A190,190 0 0,1 444.5,375 Z" fill="#c8960c" opacity="0.25"/>
+          <text transform="translate(380,160) rotate(30)" text-anchor="middle" fill="#6b4e00" class="wheel-label-inner">NUTTY</text>
+          <!-- outer descriptors -->
+          <text transform="translate(320,80) rotate(10)" text-anchor="middle" fill="#3a2e1f" class="wheel-label-outer">hazelnut</text>
+          <text transform="translate(395,115) rotate(25)" text-anchor="middle" fill="#3a2e1f" class="wheel-label-outer">almond</text>
+          <text transform="translate(450,175) rotate(40)" text-anchor="middle" fill="#3a2e1f" class="wheel-label-outer">walnut</text>
+          <text transform="translate(468,250) rotate(55)" text-anchor="middle" fill="#3a2e1f" class="wheel-label-outer">toasted oat</text>
+
+          <!-- SECTOR 2: EARTHY (right, 60-120deg) — forest green -->
+          <path d="M280,280 L475.1,392.5 A225,225 0 0,1 280,505 Z" fill="#4a6741" opacity="0.18"/>
+          <path d="M280,280 L444.5,375 A190,190 0 0,1 280,470 Z" fill="#4a6741" opacity="0.25"/>
+          <text transform="translate(430,405) rotate(90)" text-anchor="middle" fill="#2d4429" class="wheel-label-inner">EARTHY</text>
+          <text transform="translate(488,355) rotate(70)" text-anchor="middle" fill="#3a2e1f" class="wheel-label-outer">wet leaf</text>
+          <text transform="translate(498,420) rotate(85)" text-anchor="middle" fill="#3a2e1f" class="wheel-label-outer">barnyard</text>
+          <text transform="translate(480,480) rotate(100)" text-anchor="middle" fill="#3a2e1f" class="wheel-label-outer">forest floor</text>
+          <text transform="translate(440,515) rotate(112)" text-anchor="middle" fill="#3a2e1f" class="wheel-label-outer">hay</text>
+
+          <!-- SECTOR 3: MINERAL (bottom-right to bottom, 120-180deg) — slate blue -->
+          <path d="M280,280 L280,505 A225,225 0 0,1 84.9,392.5 Z" fill="#4a6080" opacity="0.18"/>
+          <path d="M280,280 L280,470 A190,190 0 0,1 115.5,375 Z" fill="#4a6080" opacity="0.25"/>
+          <text transform="translate(175,430) rotate(150)" text-anchor="middle" fill="#1e3448" class="wheel-label-inner">MINERAL</text>
+          <text transform="translate(245,500) rotate(130)" text-anchor="middle" fill="#3a2e1f" class="wheel-label-outer">wet stone</text>
+          <text transform="translate(155,488) rotate(148)" text-anchor="middle" fill="#3a2e1f" class="wheel-label-outer">slate</text>
+          <text transform="translate(95,445) rotate(165)" text-anchor="middle" fill="#3a2e1f" class="wheel-label-outer">iron</text>
+
+          <!-- SECTOR 4: GRASSY (left, 180-240deg) — lime green -->
+          <path d="M280,280 L84.9,392.5 A225,225 0 0,1 84.9,167.5 Z" fill="#7a9441" opacity="0.18"/>
+          <path d="M280,280 L115.5,375 A190,190 0 0,1 115.5,185 Z" fill="#7a9441" opacity="0.25"/>
+          <text transform="translate(122,278) rotate(210)" text-anchor="middle" fill="#3a5010" class="wheel-label-inner">GRASSY</text>
+          <text transform="translate(62,355) rotate(195)" text-anchor="middle" fill="#3a2e1f" class="wheel-label-outer">cut grass</text>
+          <text transform="translate(45,282) rotate(210)" text-anchor="middle" fill="#3a2e1f" class="wheel-label-outer">green stem</text>
+          <text transform="translate(62,205) rotate(228)" text-anchor="middle" fill="#3a2e1f" class="wheel-label-outer">alfalfa</text>
+
+          <!-- SECTOR 5: TOASTED (top-left, 240-300deg) — warm amber -->
+          <path d="M280,280 L84.9,167.5 A225,225 0 0,1 280,55 Z" fill="#c87800" opacity="0.16"/>
+          <path d="M280,280 L115.5,185 A190,190 0 0,1 280,90 Z" fill="#c87800" opacity="0.22"/>
+          <text transform="translate(175,135) rotate(270)" text-anchor="middle" fill="#6b3800" class="wheel-label-inner">TOASTED</text>
+          <text transform="translate(96,155) rotate(248)" text-anchor="middle" fill="#3a2e1f" class="wheel-label-outer">caramel</text>
+          <text transform="translate(140,88) rotate(265)" text-anchor="middle" fill="#3a2e1f" class="wheel-label-outer">malt</text>
+          <text transform="translate(205,60) rotate(282)" text-anchor="middle" fill="#3a2e1f" class="wheel-label-outer">light coffee</text>
+
+          <!-- SECTOR 6: DEFECTS (top, thin slice 300-360deg) — muted red -->
+          <!-- We represent DEFECTS as a narrower arc for authenticity -->
+          <!-- Actually, 6 equal sectors = 60deg each. Let's keep 6 equal -->
+          <!-- Defects: 300-360 = top area left of 12 o'clock -->
+          <path d="M280,280 L280,55 A225,225 0 0,0 84.9,167.5 Z" fill="#8b2020" opacity="0.13"/>
+          <path d="M280,280 L280,90 A190,190 0 0,0 115.5,185 Z" fill="#8b2020" opacity="0.18"/>
+          <text transform="translate(188,175) rotate(330)" text-anchor="middle" fill="#5c1010" class="wheel-label-inner">DEFECTS</text>
+          <text transform="translate(150,95) rotate(312)" text-anchor="middle" fill="#5c1010" class="wheel-label-outer">musty</text>
+          <text transform="translate(218,62) rotate(330)" text-anchor="middle" fill="#5c1010" class="wheel-label-outer">rancid</text>
+          <text transform="translate(270,50) rotate(348)" text-anchor="middle" fill="#5c1010" class="wheel-label-outer">TCA-like</text>
+
+          <!-- Ring separators -->
+          <circle cx="280" cy="280" r="48" fill="none" stroke="#4a1529" stroke-width="2"/>
+          <circle cx="280" cy="280" r="130" fill="none" stroke="#c9b98a" stroke-width="1" stroke-dasharray="4,3" opacity="0.7"/>
+          <circle cx="280" cy="280" r="190" fill="none" stroke="#c9b98a" stroke-width="1" stroke-dasharray="4,3" opacity="0.5"/>
+          <circle cx="280" cy="280" r="225" fill="none" stroke="#c9b98a" stroke-width="0.8" opacity="0.4"/>
+
+          <!-- Sector dividers -->
+          <line x1="280" y1="280" x2="280" y2="55" stroke="#c9b98a" stroke-width="0.8" opacity="0.6"/>
+          <line x1="280" y1="280" x2="475.1" y2="392.5" stroke="#c9b98a" stroke-width="0.8" opacity="0.6"/>
+          <line x1="280" y1="280" x2="475.1" y2="167.5" stroke="#c9b98a" stroke-width="0.8" opacity="0.6"/>
+          <line x1="280" y1="280" x2="280" y2="505" stroke="#c9b98a" stroke-width="0.8" opacity="0.6"/>
+          <line x1="280" y1="280" x2="84.9" y2="392.5" stroke="#c9b98a" stroke-width="0.8" opacity="0.6"/>
+          <line x1="280" y1="280" x2="84.9" y2="167.5" stroke="#c9b98a" stroke-width="0.8" opacity="0.6"/>
+        </svg>
+      </div>
+
+      <div class="wheel-legend">
+        <div class="wheel-legend-item"><div class="wheel-swatch" style="background:#c8960c;"></div> Nutty — hazelnut, almond, walnut, toasted oat</div>
+        <div class="wheel-legend-item"><div class="wheel-swatch" style="background:#4a6741;"></div> Earthy — wet leaf, barnyard, forest floor, hay</div>
+        <div class="wheel-legend-item"><div class="wheel-swatch" style="background:#4a6080;"></div> Mineral — wet stone, slate, iron</div>
+        <div class="wheel-legend-item"><div class="wheel-swatch" style="background:#7a9441;"></div> Grassy — cut grass, green stem, alfalfa</div>
+        <div class="wheel-legend-item"><div class="wheel-swatch" style="background:#c87800;"></div> Toasted — caramel, malt, light coffee</div>
+        <div class="wheel-legend-item"><div class="wheel-swatch" style="background:#8b2020;"></div> Defects — musty, rancid, TCA-like</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VINTAGE CHART -->
+<section id="vintages">
+  <span class="section-label">Vintage Assessment</span>
+  <h2 class="section-title">Regional Vintage Chart, 2015&ndash;2025</h2>
+  <p class="section-intro">Ratings represent the consensus score of the full Buckwheat Spectator panel, assessed six months post-harvest. Regional conditions are summarised for archival and study purposes.</p>
+
+  <div class="vintage-table-wrap">
+    <table class="vintage-table">
+      <thead>
+        <tr>
+          <th>Year</th>
+          <th>Pennsylvania</th>
+          <th>Volga Basin</th>
+          <th>Hokkaido</th>
+          <th>Tartary / Yunnan</th>
+          <th>Brittany</th>
+          <th>Panel Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="year">2025</td>
+          <td class="score-cell score-excellent">90</td>
+          <td class="score-cell score-excellent">88</td>
+          <td class="score-cell score-excellent">91</td>
+          <td class="score-cell score-excellent">89</td>
+          <td class="score-cell score-excellent">90</td>
+          <td><span class="vintage-note">Early assessment only; harvest conditions above-average across most regions. Hokkaido benefited from an unusually dry August.</span></td>
+        </tr>
+        <tr>
+          <td class="year">2024</td>
+          <td class="score-cell score-excellent">88</td>
+          <td class="score-cell score-excellent">91</td>
+          <td class="score-cell score-excellent">89</td>
+          <td class="score-cell score-excellent">93</td>
+          <td class="score-cell score-excellent">87</td>
+          <td><span class="vintage-note">Tartary highlands produced exceptional rutin concentration following a dry July. Brittany suffered mid-August rain; groats slightly dilute.</span></td>
+        </tr>
+        <tr>
+          <td class="year">2023</td>
+          <td class="score-cell score-excellent">91</td>
+          <td class="score-cell score-excellent">89</td>
+          <td class="score-cell score-outstanding">93</td>
+          <td class="score-cell score-excellent">90</td>
+          <td class="score-cell score-excellent">92</td>
+          <td><span class="vintage-note">Broadly excellent season. Hokkaido's warm summer and cold snap in late September yielded groats of singular aromatic precision.</span></td>
+        </tr>
+        <tr>
+          <td class="year">2022</td>
+          <td class="score-cell score-excellent">90</td>
+          <td class="score-cell score-excellent">87</td>
+          <td class="score-cell score-excellent">91</td>
+          <td class="score-cell score-outstanding">94</td>
+          <td class="score-cell score-excellent">89</td>
+          <td><span class="vintage-note">Tartary Manisoba reached record rutin density. Volga basin experienced drought stress; lean, tight groats with angular minerality.</span></td>
+        </tr>
+        <tr>
+          <td class="year">2021</td>
+          <td class="score-cell score-outstanding">94</td>
+          <td class="score-cell score-excellent">90</td>
+          <td class="score-cell score-excellent">92</td>
+          <td class="score-cell score-excellent">91</td>
+          <td class="score-cell score-outstanding">95</td>
+          <td><span class="vintage-note">A benchmark year for Pennsylvania and Brittany alike. Ideal thermal oscillation through the growing season; full mineral development achieved.</span></td>
+        </tr>
+        <tr>
+          <td class="year">2020</td>
+          <td class="score-cell score-excellent">89</td>
+          <td class="score-cell score-excellent">91</td>
+          <td class="score-cell score-excellent">88</td>
+          <td class="score-cell score-excellent">92</td>
+          <td class="score-cell score-excellent">90</td>
+          <td><span class="vintage-note">Manchurian heartland excelled; cool summer produced lighter-bodied groats of exceptional aromatic complexity. Hokkaido harvest disrupted by typhoon season.</span></td>
+        </tr>
+        <tr>
+          <td class="year">2019</td>
+          <td class="score-cell score-legendary">98</td>
+          <td class="score-cell score-excellent">92</td>
+          <td class="score-cell score-outstanding">94</td>
+          <td class="score-cell score-excellent">91</td>
+          <td class="score-cell score-excellent">93</td>
+          <td><span class="vintage-note">The Pennsylvania Allegheny Plateau achieved a once-in-a-generation expression. The Mancan Reserve from this vintage remains the highest-scoring groat in 38 years of panel records.</span></td>
+        </tr>
+        <tr>
+          <td class="year">2018</td>
+          <td class="score-cell score-excellent">91</td>
+          <td class="score-cell score-outstanding">96</td>
+          <td class="score-cell score-excellent">90</td>
+          <td class="score-cell score-excellent">89</td>
+          <td class="score-cell score-excellent">92</td>
+          <td><span class="vintage-note">Volga basin's finest decade. The Smolensk long-summer produced Petrovsky's landmark Reserve; notes of mineral austerity and refined barnyard complexity throughout the appellation.</span></td>
+        </tr>
+        <tr>
+          <td class="year">2017</td>
+          <td class="score-cell score-excellent">89</td>
+          <td class="score-cell score-excellent">88</td>
+          <td class="score-cell score-excellent">91</td>
+          <td class="score-cell score-excellent">90</td>
+          <td class="score-cell score-outstanding">95</td>
+          <td><span class="vintage-note">Brittany's Atlantic-tempered climate delivered a Cuvée Sombre of rare structural authority. Late-harvest timing rewarded; fog-driven minerality at its most complete.</span></td>
+        </tr>
+        <tr>
+          <td class="year">2016</td>
+          <td class="score-cell score-excellent">87</td>
+          <td class="score-cell score-excellent">89</td>
+          <td class="score-cell score-excellent">88</td>
+          <td class="score-cell score-excellent">87</td>
+          <td class="score-cell score-excellent">88</td>
+          <td><span class="vintage-note">A cool, wet spring delayed flowering across most appellations; resulting groats lighter-bodied but with exceptional aromatic complexity and precise floral accents. Underrated.</span></td>
+        </tr>
+        <tr>
+          <td class="year">2015</td>
+          <td class="score-cell score-excellent">90</td>
+          <td class="score-cell score-excellent">91</td>
+          <td class="score-cell score-excellent">89</td>
+          <td class="score-cell score-excellent">92</td>
+          <td class="score-cell score-excellent">90</td>
+          <td><span class="vintage-note">Solid across the board; Tartary highlands showed the earliest indication of what would become the cultivar's decade of dominance. An important reference vintage for study purposes.</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- PAIRINGS -->
+<section id="pairings" class="full-bleed alt-bg">
+  <div class="section-inner">
+    <span class="section-label">The Art of Accompaniment</span>
+    <h2 class="section-title">Pairing Recommendations</h2>
+    <p class="section-intro">Pairing buckwheat is an act of considered restraint. One does not simply juxtapose; one finds the resonance between terroir and table that reveals both partners in their best light.</p>
+
+    <div class="pairings-grid">
+
+      <div class="pairing-card">
+        <div class="pairing-title">2021 Manor Grand Cru &times; Ib&eacute;rico Ham &amp; 2018 Sancerre</div>
+        <p class="pairing-body">The Manor's round, saline mid-palate mirrors the mineral tension of a fine Sancerre Blanc, while the fat-marbled sweetness of 36-month Jam&oacute;n Ib&eacute;rico provides the necessary counterweight. Serve the groats at precisely 14&#176;C, lightly pan-roasted. Do not let the Sancerre exceed 10&#176;C.</p>
+      </div>
+
+      <div class="pairing-card">
+        <div class="pairing-title">2019 Koto Single-Origin &times; Cold Soba &amp; Dashi</div>
+        <p class="pairing-body">An intra-regional pairing of unusual logic: the Koto's aromatic precision is amplified rather than obscured when expressed as hand-milled soba of 100% Hokkaido groat. The dashi — preferably hon-dashi from first-flush katsuobushi — provides the umami scaffolding that allows the floral finish to resolve without competition.</p>
+      </div>
+
+      <div class="pairing-card">
+        <div class="pairing-title">2019 Mancan Reserve &times; Osetra Caviar &amp; Blini</div>
+        <p class="pairing-body">The legendary 2019 Pennsylvania expression demands a partner of equivalent register. Osetra's iodine-forward brine and precise salinity interact with the Mancan's forty-second mineral finish to produce an extended retro-nasal experience this critic describes, without apology, as moving. Serve with a glass of Krug NV. Speak only if spoken to.</p>
+      </div>
+
+      <div class="pairing-card">
+        <div class="pairing-title">2019 Koto &times; 2017 Mancan Sparkling &mdash; A Study in Contrast</div>
+        <p class="pairing-body">A buckwheat-and-buckwheat vertical pairing, and perhaps the most intellectually satisfying exercise available to the advanced practitioner. The Koto's tight mineral structure is placed in direct dialogue with the Mancan Sparkling's effervescent nuttiness, producing a study in textural contrast that rewards repeated evaluation over the course of an evening.</p>
+      </div>
+
+      <div class="pairing-card">
+        <div class="pairing-title">2018 Domaine de Petrovsky &times; Smoked Sturgeon</div>
+        <p class="pairing-body">An expression of the Volga basin paired with one of the Volga's most distinguished exports. The Petrovsky's austere mineral backbone and barnyard complexity find their natural counterpoint in the smoky, fat-rich depth of cold-smoked Beluga sturgeon. Accompany with sliced rye bread, unsalted cultured butter, and a generous silence.</p>
+      </div>
+
+      <div class="pairing-card">
+        <div class="pairing-title">2021 Manisoba Tartary &times; Miso-Cured Black Cod</div>
+        <p class="pairing-body">Tartary buckwheat, the most structurally complex of the Fagopyrum family, requires an equally assertive partner. Black cod's sweet-umami richness, when tempered by a white miso cure of five days, provides the necessary amplitude. The Manisoba's rutin-driven bitterness cuts through fat with surgical precision. One of the great pan-Pacific pairings of the current era.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATION -->
+<section id="certification">
+  <span class="section-label">Professional Development</span>
+  <h2 class="section-title">The Buckwheat Certification Programme</h2>
+  <p class="section-intro">Administered jointly by the Institut Fagopyrum (Dijon), the Hokkaido Groat Academy, and the Smolensk School of Cereal Arts. The most rigorous credentialing system in the field of non-wheat connoisseurship.</p>
+
+  <div class="cert-ladder">
+    <div class="cert-tier header">
+      <div class="cert-cell">Designation</div>
+      <div class="cert-cell">Duration</div>
+      <div class="cert-cell">Tuition</div>
+      <div class="cert-cell">Pass Rate</div>
+    </div>
+
+    <div class="cert-tier">
+      <div class="cert-cell">
+        <span class="cert-name">Junior Buckwheat Steward</span>
+        <span class="cert-abbrev">JBS</span>
+        <span class="cert-locations">Paris &middot; Smolensk &middot; Online</span>
+        <div style="font-size:0.82rem;color:var(--ink-light);margin-top:0.5rem;font-style:italic;">An introduction to regional cultivars, basic aromatic analysis, and the fundamentals of provenance documentation. Written examination only; no live tasting required at this level.</div>
+      </div>
+      <div class="cert-cell"><span class="cert-stat">6 weeks</span><span style="font-size:0.78rem;color:var(--ink-light);">Self-paced module</span></div>
+      <div class="cert-cell"><span class="cert-stat">$1,400</span></div>
+      <div class="cert-cell"><span class="cert-stat">78%</span></div>
+    </div>
+
+    <div class="cert-tier">
+      <div class="cert-cell">
+        <span class="cert-name">Certified Buckwheat Sommelier</span>
+        <span class="cert-abbrev">CBS</span>
+        <span class="cert-locations">Paris &middot; Hokkaido</span>
+        <div style="font-size:0.82rem;color:var(--ink-light);margin-top:0.5rem;font-style:italic;">Blind identification of twelve cultivars by aroma and palate; written vintage theory examination covering 2009&ndash;present; oral defence of a 4,000-word terroir essay. Tasting component held in Dijon.</div>
+      </div>
+      <div class="cert-cell"><span class="cert-stat">8 months</span><span style="font-size:0.78rem;color:var(--ink-light);">Part-time study</span></div>
+      <div class="cert-cell"><span class="cert-stat">$4,800</span></div>
+      <div class="cert-cell"><span class="cert-stat">41%</span></div>
+    </div>
+
+    <div class="cert-tier">
+      <div class="cert-cell">
+        <span class="cert-name">Advanced Buckwheat Sommelier</span>
+        <span class="cert-abbrev">ABS</span>
+        <span class="cert-locations">Paris &middot; Hokkaido &middot; Smolensk</span>
+        <div style="font-size:0.82rem;color:var(--ink-light);margin-top:0.5rem;font-style:italic;">Blind identification of twenty-four cultivars by region and vintage within a 15-minute window; a 10,000-word original research thesis; three-day residential practical examination at a certified mill. Prerequisites: CBS with distinction.</div>
+      </div>
+      <div class="cert-cell"><span class="cert-stat">18 months</span><span style="font-size:0.78rem;color:var(--ink-light);">Full-time equivalent</span></div>
+      <div class="cert-cell"><span class="cert-stat">$9,500</span></div>
+      <div class="cert-cell"><span class="cert-stat">19%</span></div>
+    </div>
+
+    <div class="cert-tier elite">
+      <div class="cert-cell">
+        <span class="cert-name" style="color:var(--gold);">Master of Buckwheat</span>
+        <span class="cert-abbrev">MB</span>
+        <span class="cert-locations">Hokkaido only &middot; Invitation to sit</span>
+        <div style="font-size:0.82rem;color:var(--ink-light);margin-top:0.5rem;font-style:italic;">The terminal qualification in Fagopyrum scholarship. Blind identification of forty cultivars from seventeen appellations; five-year supervised mentorship under an existing MB; a 30,000-word contribution to the field. There are currently 23 active Masters of Buckwheat worldwide.</div>
+      </div>
+      <div class="cert-cell"><span class="cert-stat gold-stat">3&ndash;5 years</span><span style="font-size:0.78rem;color:var(--ink-light);">Mentorship-based</span></div>
+      <div class="cert-cell"><span class="cert-stat gold-stat">$18,000</span></div>
+      <div class="cert-cell"><span class="cert-stat danger">4%</span></div>
+    </div>
+  </div>
+
+  <p style="font-family:'EB Garamond',serif;font-style:italic;font-size:0.85rem;color:var(--ink-light);margin-top:1.2rem;">
+    Applications for the 2026&ndash;2027 ABS cohort close 1 October 2026. The MB examination is conducted biennially; the next sitting is Hokkaido, March 2027. Enquiries: <span style="font-style:normal;font-family:'Cormorant SC',serif;letter-spacing:0.08em;">admissions@institutfagopyrum.org</span>
+  </p>
+</section>
+
+<!-- EVENTS -->
+<section id="events" class="full-bleed alt-bg">
+  <div class="section-inner">
+    <span class="section-label">Calendar of Events</span>
+    <h2 class="section-title">Upcoming Tastings &amp; Symposia</h2>
+    <p class="section-intro">All events are conducted under the Chatham House protocol. Mobile telephones are surrendered at the door. Dress code is indicated for each occasion.</p>
+
+    <div class="events-list">
+
+      <div class="event-card">
+        <div class="event-date-block">
+          <span class="event-month">Sep</span>
+          <span class="event-day">14</span>
+          <span class="event-year">2026</span>
+        </div>
+        <div>
+          <div class="event-title">Vertical Tasting — Petrovsky Estate, 2014&ndash;2024</div>
+          <div class="event-meta">Black Tie &nbsp;&middot;&nbsp; Manor House, Litchfield County, Connecticut &nbsp;&middot;&nbsp; 28 Guests Maximum</div>
+          <p class="event-desc">A complete vertical of the Domaine de Petrovsky R&eacute;serve, presented by Henrik Solberg-Ostrowski MB, with commentary by Anastasia Volkov-Brennan ABS. Ten consecutive harvests will be assessed blind before being revealed in reverse chronological order. The 2018 and 2019 will be poured last, and not discussed until all scores have been submitted in writing.</p>
+          <span class="event-price">$850 per person</span>
+          <button class="event-enquire">Enquire for Allocation</button>
+        </div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-date-block">
+          <span class="event-month">Oct</span>
+          <span class="event-day">3</span>
+          <span class="event-year">2026</span>
+        </div>
+        <div>
+          <div class="event-title">Hokkaido Master Class: Koto &amp; Koban, Single-Region Afternoon</div>
+          <div class="event-meta">Smart Casual &nbsp;&middot;&nbsp; Buckwheat Academy, Sapporo &nbsp;&middot;&nbsp; 18 Guests Maximum</div>
+          <p class="event-desc">An afternoon dedicated exclusively to the Niigata and Hokkaido appellations, led by Yuki Nakamura-Estienne MBA and two visiting Masters from the Kyoto School. Four vintages of Koto (2019&ndash;2022) will be assessed alongside three vintages of Koban (2021&ndash;2023). A light kaiseki meal is served between flights. Interpretation is provided; no Japanese language required.</p>
+          <span class="event-price">$620 per person</span>
+          <button class="event-enquire">Enquire for Allocation</button>
+        </div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-date-block">
+          <span class="event-month">Nov</span>
+          <span class="event-day">22</span>
+          <span class="event-year">2026</span>
+        </div>
+        <div>
+          <div class="event-title">Terroir Symposium: Pennsylvania Dutch Country vs. Volga Basin</div>
+          <div class="event-meta">Lounge Suit &nbsp;&middot;&nbsp; The Athenaeum, Philadelphia &nbsp;&middot;&nbsp; 60 Guests</div>
+          <p class="event-desc">An annual comparative symposium hosted by the International Buckwheat Council. This year's proposition: "That the alluvial minerality of the Volga basin represents a fundamentally distinct aesthetic register from the limestone-driven structure of the Allegheny Plateau." Panellists include Margaux Estienne-Beauvoir, Henrik Solberg-Ostrowski, and two guest critics from the Institut Fagopyrum. A formal dinner follows.</p>
+          <span class="event-price">$390 per person</span>
+          <button class="event-enquire">Register Interest</button>
+        </div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-date-block">
+          <span class="event-month">Mar</span>
+          <span class="event-day">7</span>
+          <span class="event-year">2027</span>
+        </div>
+        <div>
+          <div class="event-title">MB Examination &mdash; Hokkaido Sitting (Biennial)</div>
+          <div class="event-meta">Formal Dress &nbsp;&middot;&nbsp; Hokkaido Groat Academy, Sapporo &nbsp;&middot;&nbsp; By Invitation Only</div>
+          <p class="event-desc">The biennial Master of Buckwheat examination. Forty cultivars across seventeen appellations will be presented blind over three consecutive days. Candidates must hold the ABS with distinction and a letter of endorsement from an existing MB. The examination is conducted in silence. Results are announced by post, within sixty days, in handwritten correspondence from the examining panel.</p>
+          <span class="event-price">By Invitation Only</span>
+          <button class="event-enquire">Confirm Candidacy</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-title">Buckwheat Spectator</div>
+  <div class="footer-strap">The International Journal of Fagopyrum Scholarship &nbsp;&middot;&nbsp; Established 1987</div>
+
+  <div class="footer-links">
+    <a href="cultivars.html">Cultivar Registry</a>
+    <a href="regions.html">Regions</a>
+    <a href="events.html">Events</a>
+    <a href="reserve.html">Reserve a Tasting</a>
+    <a href="concours.html">Concours</a>
+    <a href="about.html">About</a>
+  </div>
+
+  <hr class="footer-rule">
+
+  <div class="footer-masthead">
+    <strong style="font-size:0.72rem;color:rgba(232,213,163,0.75);letter-spacing:0.2em;">EDITORIAL BOARD</strong><br>
+    Margaux Estienne-Beauvoir &nbsp;&middot;&nbsp; Editor-in-Chief &amp; Senior Critic<br>
+    Henrik Solberg-Ostrowski MB &nbsp;&middot;&nbsp; Master of Buckwheat, Eastern European Affairs<br>
+    Yuki Nakamura-Estienne MBA &nbsp;&middot;&nbsp; Asia-Pacific Bureau Chief<br>
+    Anastasia Volkov-Brennan ABS &nbsp;&middot;&nbsp; Volga Basin Correspondent<br>
+    Fran&ccedil;ois-Xavier Morin-Duhamel &nbsp;&middot;&nbsp; Brittany &amp; Northern France<br>
+    Patrick Czernowitz-Hale ABS &nbsp;&middot;&nbsp; North American Field Editor
+  </div>
+
+  <div class="footer-copyright">
+    &copy; 2026 Buckwheat Spectator, a publication of the Institut Fagopyrum Group.<br>
+    All groat scores are the independent opinion of the tasting panel and do not constitute investment advice.<br>
+    Reproduction without attribution is prohibited under the International Cereal Press Convention.
+  </div>
+</footer>
+
+</body>
+</html>
