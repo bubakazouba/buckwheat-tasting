@@ -628,3 +628,205 @@ footer { background: var(--burgundy); color: var(--gold-pale); padding: 3.5rem 2
   .form-row { grid-template-columns: 1fr; }
   .sched-item { grid-template-columns: 1fr; }
 }
+
+/* ── PHOTOGRAPHY INTEGRATION ── */
+
+/* Hero photo band — appears between the burgundy hero and the featured cultivar */
+.hero-photo-band {
+  position: relative;
+  height: 420px;
+  overflow: hidden;
+  background: var(--ink);
+}
+.hero-photo-band img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+  opacity: 0.78;
+  display: block;
+}
+.hero-photo-caption {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  padding: 2rem 2rem 0.8rem;
+  background: linear-gradient(to top, rgba(28,18,8,0.72) 0%, transparent 100%);
+  font-family: 'Cormorant SC', serif;
+  font-size: 0.62rem;
+  letter-spacing: 0.16em;
+  color: rgba(232,213,163,0.75);
+  text-align: right;
+}
+
+/* Gallery frame — photo with elegant border + italic caption */
+.gallery-frame {
+  border: 1px solid var(--rule);
+  padding: 6px;
+  background: var(--cream);
+  display: block;
+}
+.gallery-frame img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+.gallery-frame figcaption {
+  font-family: 'EB Garamond', serif;
+  font-style: italic;
+  font-size: 0.78rem;
+  color: var(--ink-light);
+  text-align: center;
+  padding: 0.5rem 0.4rem 0.2rem;
+  line-height: 1.45;
+}
+
+/* Region photo — full-width within a region section */
+.region-photo-wrap {
+  position: relative;
+  width: 100%;
+  height: 280px;
+  overflow: hidden;
+  margin-bottom: 1.8rem;
+  border: 1px solid var(--rule);
+}
+.region-photo-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+.region-photo-caption {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  padding: 1rem 1rem 0.4rem;
+  background: linear-gradient(to top, rgba(28,18,8,0.6) 0%, transparent 100%);
+  font-family: 'Cormorant SC', serif;
+  font-size: 0.6rem;
+  letter-spacing: 0.14em;
+  color: rgba(232,213,163,0.8);
+}
+
+/* Visit page photo gallery */
+.visit-photo-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.2rem;
+  margin: 2rem 0;
+}
+.visit-photo-row.three-col {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+.visit-photo-frame {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+}
+.visit-photo-frame img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+.visit-photo-frame figcaption {
+  font-family: 'Cormorant SC', serif;
+  font-size: 0.6rem;
+  letter-spacing: 0.12em;
+  color: var(--ink-light);
+  text-align: center;
+  padding: 0.4rem 0.5rem;
+  background: var(--parchment);
+  font-style: italic;
+}
+
+/* Concours photo — banner above schedule */
+.concours-photo-banner {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+  margin-bottom: 0;
+}
+.concours-photo-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+  display: block;
+  filter: brightness(0.82) saturate(0.9);
+}
+.concours-photo-banner figcaption {
+  position: absolute;
+  bottom: 0.6rem; right: 1rem;
+  font-family: 'Cormorant SC', serif;
+  font-size: 0.58rem;
+  letter-spacing: 0.14em;
+  color: rgba(232,213,163,0.75);
+}
+
+/* Botanical illustration panel */
+.botanical-panel {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  margin: 2rem 0;
+  border: 1px solid var(--rule);
+  padding: 1.5rem;
+  background: var(--parchment);
+}
+.botanical-panel img {
+  width: 160px;
+  flex-shrink: 0;
+  border: 1px solid var(--rule);
+  filter: sepia(0.15);
+}
+.botanical-panel-text {
+  font-family: 'EB Garamond', serif;
+  font-size: 0.9rem;
+  color: var(--ink-mid);
+  line-height: 1.65;
+}
+.botanical-panel-text cite {
+  display: block;
+  margin-top: 0.6rem;
+  font-family: 'Cormorant SC', serif;
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  color: var(--ink-light);
+  font-style: normal;
+}
+
+/* Cultivar hero photo — full-width image above the dark hero band */
+.cultivar-hero-photo {
+  position: relative;
+  width: 100%;
+  height: 340px;
+  overflow: hidden;
+}
+.cultivar-hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: brightness(0.78) saturate(0.85);
+  display: block;
+}
+.cultivar-hero-photo figcaption {
+  position: absolute;
+  bottom: 0.5rem; right: 1rem;
+  font-family: 'Cormorant SC', serif;
+  font-size: 0.58rem;
+  letter-spacing: 0.12em;
+  color: rgba(232,213,163,0.7);
+}
+
+@media (max-width: 640px) {
+  .hero-photo-band { height: 260px; }
+  .visit-photo-row { grid-template-columns: 1fr; }
+  .visit-photo-row.three-col { grid-template-columns: 1fr; }
+  .botanical-panel { flex-direction: column; }
+  .botanical-panel img { width: 100%; max-width: 200px; }
+  .region-photo-wrap { height: 200px; }
+  .concours-photo-banner { height: 200px; }
+  .cultivar-hero-photo { height: 220px; }
+}
